@@ -1,0 +1,9 @@
+{
+  "name": "ЗИМОГРАЙ — Велика новорічна пригода",
+  "short_name": "ЗИМОГРАЙ",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#07172c",
+  "theme_color": "#123b65",
+  "lang": "uk"
+}
